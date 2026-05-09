@@ -31,7 +31,13 @@ pip install -r requirements.txt
 jupyter notebook analysis.ipynb
 ```
 
-3. Run all cells top to bottom (`Kernel → Restart & Run All`).
+3. Create the charts folder:
+
+```bash
+mkdir charts
+```
+
+4. Run all cells top to bottom (`Kernel → Restart & Run All`).
 
 Charts are saved automatically to the `charts/` folder.
 
